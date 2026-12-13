@@ -122,6 +122,7 @@ The text in `<diagram>` is base64, then raw deflate, then URL encoding. `diagram
 
 - The files were not opened in draw.io itself, because it was not available during development. The tests read the XML back with this tool's own reader, and the pictures come from its own SVG preview.
 - The reader was tested with files written in the draw.io format by the tests, not with a collection of real diagrams.
+- Developed and tested on Linux with Python 3.14. CI also runs 3.11. Windows, macOS and the Claude Code plugin install were not tested.
 - Text sizes are estimates from Helvetica widths, with 10% slack. Labels with their own font size, color or images are skipped.
 - Edges that draw.io routes when it opens a file have no stored line. They are counted as "not checked", not guessed.
 - A spec can have 100 nodes and 200 edges. A dense graph of that size took about 12 seconds to build.
