@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 10 1360 496" width="1360" height="496" font-family="Helvetica, Arial, sans-serif">
+<title>Checkout</title>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8.5" refY="4" orient="auto-start-reverse"><path d="M0 0L9 4L0 8Z" fill="context-stroke"/></marker></defs>
+<rect x="20" y="10" width="1360" height="496" fill="#FFFFFF"/>
+<rect x="200" y="80" width="920" height="390" fill="#FFFFFF" stroke="#6B7280"/><rect x="200" y="80" width="920" height="30" fill="#F3F4F6" stroke="#6B7280"/><text font-size="12" fill="#111827" text-anchor="middle" font-weight="bold"><tspan x="660" y="99.2">Shop VPC</tspan></text>
+<rect x="630" y="140" width="180" height="300" fill="#FFFFFF" stroke="#6B7280"/><rect x="630" y="140" width="180" height="30" fill="#F3F4F6" stroke="#6B7280"/><text font-size="12" fill="#111827" text-anchor="middle" font-weight="bold"><tspan x="720" y="159.2">Data</tspan></text>
+<polyline points="90,289.99998 230,290.00002" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="330,310 410,310" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="523.33328,299.99998 640,300 640,240 670,240" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="523.33328,320.00002 640,320 640,370 660,370" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="780,370 900,370 900,320 936.66672,320.00002" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1090,310 1220,310" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="936.66672,299.99998 800,300 800,240 770,240" fill="none" stroke="#4B5563" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<text font-size="18" fill="#111827" text-anchor="start" font-weight="bold"><tspan x="42" y="51.3">Checkout</tspan></text>
+<path d="M62 278a8 8 0 1 0 16 0a8 8 0 1 0 -16 0" fill="#F3F4F6" stroke="#6B7280"/><path d="M70 286V310M50 290H90M50 330L70 310L90 330" fill="none" stroke="#6B7280"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="70" y="345.4">Shopper</tspan></text>
+<rect x="230" y="280" width="100" height="60" rx="0" fill="#FFFFFF" stroke="#374151"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="280" y="314.2">Web app</tspan></text>
+<path d="M430 280H510L530 310L510 340H430L410 310Z" fill="#DBEAFE" stroke="#2563EB"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="470" y="314.2">Orders API</tspan></text>
+<path d="M950 280H1070L1090 310L1070 340H950L930 310Z" fill="#DBEAFE" stroke="#2563EB"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="1010" y="314.2">Payment worker</tspan></text>
+<path d="M670 212A50 12 0 0 1 770 212V268A50 12 0 0 1 670 268Z" fill="#DCFCE7" stroke="#15803D"/><path d="M670 212A50 12 0 0 0 770 212" fill="none" stroke="#15803D"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="720" y="250.2">Orders</tspan></text>
+<path d="M660 342A60 12 0 0 1 780 342V398A60 12 0 0 1 660 398Z" fill="#FFEDD5" stroke="#C2410C"/><path d="M660 342A60 12 0 0 0 780 342" fill="none" stroke="#C2410C"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="720" y="380.2">Payment queue</tspan></text>
+<rect x="1220" y="280" width="140" height="60" rx="0" fill="#F3F4F6" stroke="#6B7280"/><text font-size="12" fill="#111827" text-anchor="middle"><tspan x="1290" y="314.2">Payment provider</tspan></text>
+<rect x="138.971" y="282.4" width="42.058" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="160" y="293.85">HTTPS</tspan></text>
+<rect x="352.3315" y="302.4" width="35.337" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="370" y="313.85">JSON</tspan></text>
+<rect x="596.827783" y="292.399995" width="28.011" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="610.833283" y="303.849995">SQL</tspan></text>
+<rect x="571.713635" y="312.400007" width="54.906" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="599.166635" y="323.850007">new order</tspan></text>
+<rect x="841.738998" y="362.4" width="44.522" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="863.999998" y="373.85">next job</tspan></text>
+<rect x="1135.1865" y="302.4" width="39.627" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="1155" y="313.85">charge</tspan></text>
+<rect x="813.351312" y="292.399993" width="68.964" height="15.2" fill="#FFFFFF"/><text font-size="11" fill="#111827" text-anchor="middle"><tspan x="847.833312" y="303.849993">mark as paid</tspan></text>
+</svg>
