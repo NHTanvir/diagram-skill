@@ -1,0 +1,81 @@
+<mxfile host="diagram-skill">
+  <diagram id="page-1" name="Checkout">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Checkout" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="101" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="group-g1" value="Shop VPC" style="swimlane;html=1;startSize=30;collapsible=0;fontStyle=1;fontSize=12;fontColor=#111827;fillColor=#F3F4F6;swimlaneFillColor=#FFFFFF;strokeColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="920" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="group-g2" value="Data" style="swimlane;html=1;startSize=30;collapsible=0;fontStyle=1;fontSize=12;fontColor=#111827;fillColor=#F3F4F6;swimlaneFillColor=#FFFFFF;strokeColor=#6B7280;" vertex="1" parent="group-g1">
+          <mxGeometry x="430" y="60" width="180" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="node-user" value="Shopper" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fillColor=#F3F4F6;strokeColor=#6B7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="50" y="270" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-web" value="Web app" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#374151;fontColor=#111827;" vertex="1" parent="group-g1">
+          <mxGeometry x="30" y="200" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-api" value="Orders API" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=20;fontSize=12;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#111827;" vertex="1" parent="group-g1">
+          <mxGeometry x="210" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-worker" value="Payment worker" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=20;fontSize=12;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#111827;" vertex="1" parent="group-g1">
+          <mxGeometry x="730" y="200" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="node-db" value="Orders" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fontSize=12;fillColor=#DCFCE7;strokeColor=#15803D;fontColor=#111827;" vertex="1" parent="group-g2">
+          <mxGeometry x="40" y="60" width="100" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="node-queue" value="Payment queue" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fontSize=12;fillColor=#FFEDD5;strokeColor=#C2410C;fontColor=#111827;" vertex="1" parent="group-g2">
+          <mxGeometry x="30" y="190" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="node-bank" value="Payment provider" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#F3F4F6;strokeColor=#6B7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="280" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="HTTPS" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.166667;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-user" target="node-web">
+          <mxGeometry relative="1" as="geometry" x="0" y="0" />
+        </mxCell>
+        <mxCell id="edge-2" value="JSON" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-web" target="node-api">
+          <mxGeometry relative="1" as="geometry" x="0" y="0" />
+        </mxCell>
+        <mxCell id="edge-3" value="SQL" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.944444;exitY=0.333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-api" target="node-db">
+          <mxGeometry relative="1" as="geometry" x="-0.153226" y="0">
+            <Array as="points">
+              <mxPoint x="640" y="300" />
+              <mxPoint x="640" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" value="new order" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.944444;exitY=0.666667;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-api" target="node-queue">
+          <mxGeometry relative="1" as="geometry" x="-0.1875" y="0">
+            <Array as="points">
+              <mxPoint x="640" y="320" />
+              <mxPoint x="640" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-5" value="next job" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.041667;entryY=0.666667;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-queue" target="node-worker">
+          <mxGeometry relative="1" as="geometry" x="-0.187097" y="0">
+            <Array as="points">
+              <mxPoint x="900" y="370" />
+              <mxPoint x="900" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" value="charge" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-worker" target="node-bank">
+          <mxGeometry relative="1" as="geometry" x="0" y="0" />
+        </mxCell>
+        <mxCell id="edge-7" value="mark as paid" style="edgeStyle=none;rounded=1;html=1;strokeColor=#4B5563;fontSize=11;fontColor=#111827;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;dashed=1;exitX=0.041667;exitY=0.333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="node-worker" target="node-db">
+          <mxGeometry relative="1" as="geometry" x="-0.216176" y="0">
+            <Array as="points">
+              <mxPoint x="800" y="300" />
+              <mxPoint x="800" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,9 @@
+{
+  "name": "diagram-skill",
+  "version": "0.1.0",
+  "description": "Turns a short text spec into an editable draw.io diagram and checks its layout.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/diagram-skill",
+  "repository": "https://github.com/NHTanvir/diagram-skill",
+  "license": "MIT"
+}
