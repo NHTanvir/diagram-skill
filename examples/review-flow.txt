@@ -1,0 +1,18 @@
+title: Pull request review
+direction: TB
+
+start [Open a pull request] shape=ellipse
+ci [Run the tests] shape=rounded color=blue
+green [Tests pass?] shape=diamond
+fix [Fix the branch] shape=rounded color=red
+review [Review] shape=rounded color=blue
+ok [Approved?] shape=diamond
+merge [Merge] shape=ellipse color=green
+
+start -> ci -> green
+green -> review: yes
+green -> fix: no
+fix -> ci: push again
+review -> ok
+ok -> merge: yes
+ok -> fix: no
