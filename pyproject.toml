@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diagram-skill"
+version = "0.1.0"
+description = "diagram-skill is a Python skill and CLI that turns a short text spec into editable draw.io diagrams and lints them."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "NHTanvir" }]
+keywords = ["agent-skills", "claude-code", "ai-agents", "diagram", "drawio", "diagrams-as-code", "architecture-diagram", "flowchart", "diagrams-net", "svg", "linter", "codex", "skill-md", "python"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.7"]
+
+[project.scripts]
+diagram-skill = "diagram_skill.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/NHTanvir/diagram-skill"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diagram_skill"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]
+ignore = ["E501"]
