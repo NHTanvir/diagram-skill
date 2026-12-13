@@ -1,0 +1,22 @@
+title: Checkout
+direction: LR
+
+user [Shopper] shape=person
+group "Shop VPC" {
+  web [Web app]
+  api [Orders API] shape=service
+  worker [Payment worker] shape=service
+  group "Data" {
+    db [Orders] shape=db
+    queue [Payment queue] shape=db color=orange
+  }
+}
+bank [Payment provider] color=grey
+
+user -> web: HTTPS
+web -> api: JSON
+api -> db: SQL
+api -> queue: new order
+queue -> worker: next job
+worker -> bank: charge
+worker --> db: mark as paid
