@@ -1,0 +1,7 @@
+{
+  "name": "diagram-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "diagram-skill", "source": "./", "description": "Turns a short text spec into an editable draw.io diagram and checks its layout.", "version": "0.1.0" }
+  ]
+}
